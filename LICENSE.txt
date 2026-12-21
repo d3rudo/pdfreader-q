@@ -1,4 +1,4 @@
-ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ НА ПРОГРАММУ PDFREADER-Q (ПАКЕТ com.fear312.pdfreader)
+ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ НА ПРОГРАММУ PDFREADER-Q (ПАКЕТ ru.pdfreader.app)
 
 Copyright (c) 2026 fear312. Все права защищены.
 
