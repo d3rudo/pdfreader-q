@@ -1,6 +1,6 @@
 # pdfreader-q
 
-Публичные документы Android-приложения **pdfreader-q** (`ru.pdfbooks.reader`).
+Публичные документы Android-приложения **pdfreader-q** (`com.fear312.pdfreader`).
 
 - [Политика конфиденциальности](https://d3rudo.github.io/pdfreader-q/privacy.html)
 - [Лицензия](LICENSE.txt)
